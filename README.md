@@ -1,4 +1,4 @@
 # Webdev-demo
 This is my first Git Repository.
 <br>
-Author-Sabiha Tahniyat
+Author-Sabiha (web dev)
